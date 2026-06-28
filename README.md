@@ -24,7 +24,7 @@ This project was developed during my AI Internship to explore the fundamentals o
 1. Clone the repository
 
 ```bash
-git clone https://github.com/N-Chanuuj-NC/Data-Classification-Using-AI.git
+git clone https://github.com/N-Chanuuj-NC/Task-2-N.Chanuuj.git
 ```
 
 2. Install dependencies
